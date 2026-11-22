@@ -1,0 +1,10 @@
+# Full-resolution original photos (web copies live in site/images)
+_photos/
+
+# Local Claude settings
+.claude/settings.local.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
