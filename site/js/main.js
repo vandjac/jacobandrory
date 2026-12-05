@@ -5,7 +5,7 @@ const SITE = {
   // Paste your Zola links here once they exist, e.g.
   // rsvpUrl: "https://www.zola.com/wedding/jacobandrory/rsvp"
   rsvpUrl: "",
-  registryUrl: "",
+  registryUrl: "https://www.zola.com/registry/roryandjacob2027",
   // Ceremony start, Eastern Daylight Time (used by the countdown)
   weddingDate: "2027-08-20T16:00:00-04:00",
 };
